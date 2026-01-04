@@ -1,6 +1,7 @@
 [
   {
     "package": "fundsr",
-    "url": "https://github.com/StanTraykov/fundsr"
+    "url": "https://github.com/StanTraykov/fundsr",
+    "branch": "*release"
   }
 ]
